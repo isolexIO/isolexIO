@@ -1,4 +1,4 @@
-- 👋 Hi, I’m BluChip.Foundation
+- 👋 Hi, I’m Isolex Corporation
 - 👀 I’m interested in web3
 - 🌱 I’m currently learning about Solana tokens
 - 📫 How to reach me Telegram @isolexIO
